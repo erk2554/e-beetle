@@ -104,7 +104,7 @@
       el.textContent = value;
       if (el.hasAttribute("data-optional")) el.hidden = value === "";
     });
-    dom.heroTitle.innerHTML = heroTitleHtml(site.heroTitle);
+    if (dom.heroTitle) dom.heroTitle.innerHTML = heroTitleHtml(site.heroTitle);
 
     dom.stats.innerHTML = site.stats
       .map((stat) => `<li class="stat"><b>${esc(stat.value)}</b><span>${esc(stat.label)}</span></li>`)

@@ -525,7 +525,7 @@ html.no-sphere .hero-fallback {
 /* Black rises with the product section and covers the sphere behind it. */
 .shop {
   position: relative;
-  padding: 40px 0 72px;
+  padding: calc(var(--header-h) + 32px) 0 72px;
   background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0, #000 140px);
   scroll-margin-top: calc(var(--header-h) - 16px);
 }
