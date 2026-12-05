@@ -26,38 +26,6 @@ window.EBEETLE_CATALOG = {
   },
   "products": [
     {
-      "id": "p9",
-      "name": "คาบูโตะซุปเปอร์เรดตาชมพู L3 เพศผู้",
-      "sci": "Allomyrina dichotoma",
-      "category": "larva",
-      "price": 500,
-      "unit": "ตัว",
-      "badge": "แนะนำ",
-      "status": "available",
-      "summary": "L3 ปลาย",
-      "description": "ตัวอ่อนด้วงคาบูโตะซุปเปอร์เรดตาชมพู L3 ปลาย\nแนะนำเลี้ยงอุณหภูมิ23องศา",
-      "specs": [
-        {
-          "label": "ระยะ",
-          "value": "ตัวอ่อนระยะ 3 (L3)"
-        },
-        {
-          "label": "เวลาเลี้ยงถึงตัวเต็มวัย",
-          "value": "ประมาณ 6–10 เดือน"
-        },
-        {
-          "label": "อาหาร",
-          "value": "แมท"
-        },
-        {
-          "label": "ระดับการเลี้ยง",
-          "value": "ง่าย"
-        }
-      ],
-      "images": [],
-      "art": {}
-    },
-    {
       "id": "p4",
       "name": "ด้วงเฮอร์คิวลิส",
       "sci": "Dynastes hercules hercules",
@@ -96,6 +64,59 @@ window.EBEETLE_CATALOG = {
         "shell": "#b6a868",
         "dark": "#111111"
       }
+    },
+    {
+      "id": "p1",
+      "name": "หนอนสามเขาจันทร์",
+      "sci": "Chalcosoma chiron",
+      "category": "larva",
+      "price": 300,
+      "unit": "ตัว",
+      "badge": "ขายดี",
+      "status": "soldout",
+      "summary": "เป็นด้วงที่มีถิ่นกำเนิดอยู่ที่ประเทศไทย",
+      "description": "พ่อพันธุ์นำเข้าขนาด 120mm เป็นสายจากประเทศญี่ปุ่น",
+      "specs": [
+        {
+          "label": "ขนาด",
+          "value": "ประมาณ 4–6 ซม. (รวมเขา)"
+        },
+        {
+          "label": "ถิ่นกำเนิด",
+          "value": "ประเทศไทยและเอเชียตะวันออกเฉียงใต้"
+        },
+        {
+          "label": "อายุตัวเต็มวัย",
+          "value": "ประมาณ 2–4 เดือน"
+        },
+        {
+          "label": "ระดับการเลี้ยง",
+          "value": "ง่าย เหมาะสำหรับมือใหม่"
+        },
+        {
+          "label": "อาหาร",
+          "value": "เยลลี่ด้วง ผลไม้สุก"
+        }
+      ],
+      "images": [
+        {
+          "id": "img-ii2flipm71wz",
+          "src": "uploads/881025ec2dc2dc84066bfec4.webp"
+        },
+        {
+          "id": "img-a0axjrduomvu",
+          "src": "uploads/5f38c69c18a11735c1323d21.webp"
+        },
+        {
+          "id": "img-mj5n4xm145v3",
+          "src": "uploads/c458810585399909b08e7fed.webp"
+        },
+        {
+          "id": "img-k2jwnudz6yhz",
+          "src": "uploads/bf62ff8393b090d6ea6ee154.webp"
+        }
+      ],
+      "art": {}
     }
   ]
 };
