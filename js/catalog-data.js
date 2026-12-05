@@ -79,12 +79,12 @@ window.EBEETLE_CATALOG = {
       "specs": [],
       "images": [
         {
-          "id": "img-ii2flipm71wz",
-          "src": "uploads/881025ec2dc2dc84066bfec4.webp"
-        },
-        {
           "id": "img-a0axjrduomvu",
           "src": "uploads/5f38c69c18a11735c1323d21.webp"
+        },
+        {
+          "id": "img-ii2flipm71wz",
+          "src": "uploads/881025ec2dc2dc84066bfec4.webp"
         },
         {
           "id": "img-mj5n4xm145v3",
