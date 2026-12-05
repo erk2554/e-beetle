@@ -74,8 +74,8 @@ window.EBEETLE_CATALOG = {
       "unit": "ตัว",
       "badge": "ขายดี",
       "status": "soldout",
-      "summary": "",
-      "description": "พ่อพันธุ์นำเข้าขนาด 120mm เป็นสายจากประเทศญี่ปุ่น",
+      "summary": "พ่อพันธุ์นำเข้าขนาด 120mm เป็นสายจากประเทศญี่ปุ่น",
+      "description": "",
       "specs": [],
       "images": [
         {
